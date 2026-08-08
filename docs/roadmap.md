@@ -20,7 +20,7 @@
 * [x] GitHub Actions CI
 * [x] Typecheck script
 * [x] Prettier
-* [ ] Husky + lint-staged
+* [x] Husky + lint-staged
 * [ ] PR / Issue templates
 
 ---
